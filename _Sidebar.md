@@ -8,3 +8,7 @@
 * [第6周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC6%E5%91%A8)
 * [第7-8周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC7-8%E5%91%A8)
 * [第9周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC9%E5%91%A8)
+## 设计文档
+* [项目名称：纵横游小说网站](https://github.com/lmssssss/lmss-1/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3#%E9%A1%B9%E7%9B%AE%E5%90%8D%E7%A7%B0%E7%BA%B5%E6%A8%AA%E6%B8%B8%E5%B0%8F%E8%AF%B4%E7%BD%91%E7%AB%99)
+* [市场调研报告](https://github.com/lmssssss/lmss-1/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3#%E5%B8%82%E5%9C%BA%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A)
+* [功能说明](https://github.com/lmssssss/lmss-1/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3#%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
