@@ -1,3 +1,10 @@
 ## 项目介绍
 * [项目内容](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D#%E9%A1%B9%E7%9B%AE%E5%86%85%E5%AE%B9)
 * [项目成员](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D#%E9%A1%B9%E7%9B%AE%E6%88%90%E5%91%98)
+## 项目计划
+* [第1周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC1%E5%91%A8)
+* [第2-4周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC2-4%E5%91%A8)
+* [第5周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC5%E5%91%A8)
+* [第6周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC6%E5%91%A8)
+* [第7-8周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC7-8%E5%91%A8)
+* [第9周](https://github.com/lmssssss/lmss-1/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92#%E7%AC%AC9%E5%91%A8)
